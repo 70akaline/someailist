@@ -1,5 +1,5 @@
 # grok rules for Surge / Shadowrocket
-# Generated at: 2026-12-01T19:17:28.912Z
+# Generated at: 2026-12-03T00:30:25.802Z
 # Sources: grok=built-in
 
 DOMAIN,api.mixpanel.com
