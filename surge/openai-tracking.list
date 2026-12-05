@@ -1,9 +1,11 @@
 # openai tracking rules for Surge / Shadowrocket
-# Generated at: 2026-12-04T03:11:51.864Z
+# Generated at: 2026-12-05T10:42:48.048Z
 # Sources: openai=https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai
 
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
