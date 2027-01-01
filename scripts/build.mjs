@@ -48,7 +48,10 @@ const extraMainRulesBySource = {
 };
 
 const extraTrackingRulesBySource = {
-  anthropic: ["DOMAIN-SUFFIX,datadoghq.com"],
+  anthropic: [
+    "DOMAIN-SUFFIX,datadoghq.com",
+    "DOMAIN,s-cdn.anthropic.com",
+  ],
 };
 
 const commaRuleTypes = new Set(["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "URL-REGEX"]);
