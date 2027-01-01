@@ -51,6 +51,7 @@ const extraTrackingRulesBySource = {
   anthropic: [
     "DOMAIN-SUFFIX,datadoghq.com",
     "DOMAIN,s-cdn.anthropic.com",
+    "DOMAIN,b-0.hexagon-cdn.com",
   ],
 };
 
